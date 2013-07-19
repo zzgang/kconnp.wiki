@@ -9,21 +9,21 @@
 1. $make install
 
 ### 使用
-**命令**：
+#####命令：
 kconnp (ldcfg|start|stop|restart)
 * ldcfg: 重新加载配置文件
 * start: 启动连接池服务
 * stop: 关闭连接池服务
 * restart: 重启连接池服务
 
-**配置文件**：
+#####配置文件：
+######文件：
 * 白名单:/etc/iports.allow
 * 黑名单:/etc/iports.deny
 
-**配置文件说明**：
+######说明：
 * 黑名单优先级高于白名单
 * IP地址和端口号如果均为具体配置，那么基于该IP和端口号的连接将会预派生
 
 
-
-有任何问题请发送至：zzgang2008@gmail.com
+**有任何问题请发送至**：zzgang2008@gmail.com
