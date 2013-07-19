@@ -1,0 +1,29 @@
+### 概述
+随着互联网应用的日益广泛，服务器处理的连接数逐渐增加，建立和释放连接带来的开销逐渐增大。基于lkm的方式开发出了本模块,本模块仅支持LINUX内核2.6.18或者更高的版本。
+
+### 安装步骤
+1. $git clone http://github.com/zzgang/kconnp.git
+1. $cd kconnp
+1. $./configure
+1. $make 
+1. $make install
+
+### 使用
+**命令**：
+kconnp (ldcfg|start|stop|restart)
+* ldcfg: 重新加载配置文件
+* start: 启动连接池服务
+* stop: 关闭连接池服务
+* restart: 重启连接池服务
+
+**配置文件**：
+* 白名单:/etc/iports.allow
+* 黑名单:/etc/iports.deny
+
+**说明**：
+* 黑名单优先级高于白名单
+* IP地址和端口号如果均为具体配置，那么本连接将会预派生
+
+
+
+有任何问题请发送至：zzgang2008@gmail.com
