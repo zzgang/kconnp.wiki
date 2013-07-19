@@ -20,9 +20,9 @@ kconnp (ldcfg|start|stop|restart)
 * 白名单:/etc/iports.allow
 * 黑名单:/etc/iports.deny
 
-**说明**：
+**配置文件说明**：
 * 黑名单优先级高于白名单
-* IP地址和端口号如果均为具体配置，那么本连接将会预派生
+* IP地址和端口号如果均为具体配置，那么基于该IP和端口号的连接将会预派生
 
 
 
