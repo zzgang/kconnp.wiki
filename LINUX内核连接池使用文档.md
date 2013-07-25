@@ -10,7 +10,7 @@
 
 ### 使用
 #####命令：
-kconnp (ldcfg|start|stop|restart)
+kconnp (stats|ldcfg|start|stop|restart)
 * stats: 输出连接池统计信息
 * ldcfg: 重新加载配置文件
 * start: 启动连接池服务
