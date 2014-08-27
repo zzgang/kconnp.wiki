@@ -19,6 +19,7 @@ kconnp (stats|ldcfg|start|stop|restart)
 
 #####配置文件：
 ######文件：
+* 全局配置: /etc/kconnp.conf
 * 白名单:/etc/iports.allow
 * 黑名单:/etc/iports.deny
 
