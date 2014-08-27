@@ -20,7 +20,7 @@ kconnp (stats|ldcfg|start|stop|restart)
 #####配置文件：
 ######文件：
 * 全局配置: /etc/kconnp.conf
-> # This is the kconnp global conf
+`# This is the kconnp global conf
 # The ACL files are /etc/iports.allow and /etc/iports.deny
 
 # Maximum number of connections allowed to start
@@ -36,7 +36,7 @@ max_requests_per_connection 0
 min_spare_connections_per_iport 10
 
 # Maximum number of connections which are kept spare for per iport
-max_spare_connections_per_iport 20
+max_spare_connections_per_iport 20`
 
 * 白名单:/etc/iports.allow
 * 黑名单:/etc/iports.deny
