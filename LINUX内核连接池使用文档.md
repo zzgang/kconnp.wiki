@@ -3,7 +3,7 @@
 32位模式下仅支持X86架构CPU。
 
 ### 安装步骤
-1. $git clone https://github.com/zzgang/kconnp.git
+1. $git clone http://github.com/zzgang/kconnp.git
 1. $cd kconnp
 1. $./configure
 1. $make 
