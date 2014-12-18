@@ -1,7 +1,8 @@
 ### 概述
 本模块来减少由频繁建立和释放连接带来的系统开销,提升服务响应速度.
-安装环境要求：
- LINUX内核版本>=2.6.18, X86架构CPU
+###环境要求：
+ * X86架构CPU
+ * LINUX内核版本>=2.6.18
 
 ### 安装步骤
 1. $git clone http://github.com/zzgang/kconnp.git
