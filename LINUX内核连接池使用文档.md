@@ -3,6 +3,7 @@
 ###环境要求：
  * X86架构CPU
  * LINUX内核版本>=2.6.18
+ * host or kvm
 
 ### 安装步骤
 1. $git clone https://github.com/zzgang/kconnp.git
