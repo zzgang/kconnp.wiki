@@ -3,7 +3,7 @@
 ###环境要求：
  * X86架构CPU
  * LINUX内核版本>=2.6.18
- * 物理机或基于KVM、XEN的虚拟机
+ * 物理机或基于VMware、KVM、XEN的虚拟机
 
 ### 安装步骤
 1. $git clone https://github.com/zzgang/kconnp.git
