@@ -33,4 +33,4 @@ kconnp (stats|ldcfg|start|stop|restart)
 * 如果该配置为具体配置且为有状态的连接，那么该连接最多使用一次后，将会关闭
 
 
-**有任何问题请联系**：zzgang2008@gmail.com
+**有任何问题请联系**：737781325@qq.com
