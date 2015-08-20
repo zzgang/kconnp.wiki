@@ -25,8 +25,8 @@ kconnp (stats|ldcfg|start|stop|restart)
 #####Configuration 
 ######Files
 * Global: /etc/kconnp.conf
-* White list for ACL:/etc/iports.allow
-* Black list for ACL :/etc/iports.deny
+* White list for ACL: /etc/iports.allow
+* Black list for ACL: /etc/iports.deny
 
 ######Explains
 * The priority of black list is higer than white black list.
