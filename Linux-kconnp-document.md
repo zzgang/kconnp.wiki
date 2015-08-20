@@ -1,9 +1,9 @@
-### Summary
+### Introduction
 Reduce system overload by creating common connection pool in linux kernel layer.
 
-###Requires：
+###Requirements：
  * X86 CPU
- * Linux Version >= 2.6.18
+ * Linux kernel Version >= 2.6.18
  * Host OR VM (KVM,XEN,Vmware, etc)
 
 ### Installation
