@@ -1,5 +1,5 @@
 ### Summary
-Reduce system overload by kernel connection pool.
+Reduce system overload by creating common connection pool in linux kernel layer.
 ###Requires：
  * X86 CPU
  * LINUX Version >= 2.6.18
