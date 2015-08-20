@@ -1,9 +1,10 @@
 ### Summary
 Reduce system overload by creating common connection pool in linux kernel layer.
+
 ###Requires：
  * X86 CPU
- * LINUX Version >= 2.6.18
- * Host OR VMware、KVM、XEN VM
+ * Linux Version >= 2.6.18
+ * Host OR VM (KVM,XEN,Vmware, etc)
 
 ### Installation
 1. $git clone https://github.com/zzgang/kconnp.git
