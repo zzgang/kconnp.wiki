@@ -16,8 +16,8 @@ Linux 内核连接池，支持跨语言、多服务连接池服务，减少由�
  * 物理机或基于VMware、KVM、XEN的虚拟机
 
 ### 安装步骤
-1. $git clone https://github.com/zzgang/kconnp.git
-1. $cd kconnp
+1. $wget https://github.com/zzgang/kconnp/archive/master.zip
+1. $cd 解压目录
 1. $./configure
 1. $make 
 1. $make install
