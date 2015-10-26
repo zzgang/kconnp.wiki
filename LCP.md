@@ -26,7 +26,7 @@ LCP，Linux连接池，支持跨语言、多服务连接池服务，减少由频
 #####命令：
 kconnp (stats|ldcfg|start|stop|restart)
 * stats: 输出连接池统计信息
-* ldcfg: 重新加载配置文件
+* reload: 重新加载配置文件
 * start: 启动连接池服务
 * stop: 关闭连接池服务
 * restart: 重启连接池服务
@@ -41,6 +41,7 @@ kconnp (stats|ldcfg|start|stop|restart)
 * 黑名单优先级高于白名单
 * IP地址和端口号如果均为具体配置，那么基于该IP和端口号的连接将会预派生
 * 如果该配置为具体配置且为有状态的连接，那么该连接最多使用一次后，将会关闭
+* 统计信息每5秒更新一次
 
 
 **有任何问题请联系**：zzgang2008@foxmail.com
