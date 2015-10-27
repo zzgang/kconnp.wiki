@@ -24,7 +24,7 @@ LCP，Linux连接池，支持跨语言、多服务连接池服务，减少由频
 
 ### 使用
 #####命令：
-kconnp (stats|ldcfg|start|stop|restart)
+kconnp (stats|reload|start|stop|restart)
 * stats: 输出连接池统计信息
 * reload: 重新加载配置文件
 * start: 启动连接池服务
