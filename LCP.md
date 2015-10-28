@@ -3,7 +3,7 @@ LCP，Linux连接池，支持跨语言、多服务连接池服务，对应用层
 
 ### 特性
  * 支持跨语言(C, C++, C#, PHP, JAVA, ...)共享连接池
- * 支持多服务(Memcached, Mysql, Redis, Oracle, ...)建立连接池
+ * 支持多服务(Memcached, MySQL, Redis, Oracle, ...)建立连接池
  * 线程安全
 
 ### 工作原理图
