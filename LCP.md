@@ -17,7 +17,7 @@ LCP，Linux连接池，支持跨语言、多服务连接池服务，减少由频
  * 物理机或基于VMware、KVM、XEN的虚拟机
 
 ### 安装步骤
-1. $进入 https://github.com/zzgang/kconnp/releases，下载源码包
+1. $[下载源码包](https://github.com/zzgang/kconnp/releases)
 1. $cd 解压目录
 1. $./configure
 1. $make 
