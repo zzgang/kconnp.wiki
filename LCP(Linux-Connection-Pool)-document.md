@@ -7,7 +7,7 @@ Reduce system overload by creating common connection pool in linux kernel layer.
  * Host OR VM (KVM,XEN,Vmware, etc)
 
 ### Installation
-1. $git clone https://github.com/zzgang/kconnp.git
+1. $downloads tar package from https://github.com/zzgang/kconnp/releases
 1. $cd kconnp
 1. $./configure
 1. $make 
