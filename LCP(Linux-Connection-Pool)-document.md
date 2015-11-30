@@ -27,11 +27,22 @@ kconnp (stats|ldcfg|start|stop|restart)
 * Global: /etc/kconnp.conf
 * White list for ACL: /etc/iports.allow
 * Black list for ACL: /etc/iports.deny
+* Communication primitives: /etc/primitives.deny
 
 ######Explains
 * The priority of black list is higher than white black list.
+* The primitives list are denied by client to server, which is send from client to server to notify the server    closing the connection positivly.
 * If the iport is specified，the connections will be pre-connected.
 * If the connection is configured stateful (tag: (S))，each connection only be use one time before closing. 
 * The statistics infomation is updated every 5 seconds.
+
+#####Appendix
+######Shutdown Primitives
+* memcache:
+quit\r\r
+* redis:
+QUIT\r\n
+
+keep adding.
 
 **E-Mail:**：zzgang2008@gmail.com
