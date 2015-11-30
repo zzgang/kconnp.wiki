@@ -47,12 +47,10 @@ kconnp (stats|reload|start|stop|restart)
 * 统计信息每5秒更新一次
 
 #####附录：
-* 通知关闭原语
-######Memcache:
-quit\r\n
-######Redis
-QUIT\r\n
+###### 通知关闭原语
+* memcache quit\r\n
+* redis QUIT\r\n
 
-持续添加中
+持续添加中...
 
 **有任何问题请联系**：zzgang2008@foxmail.com
