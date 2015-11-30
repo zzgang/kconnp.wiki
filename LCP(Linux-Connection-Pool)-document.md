@@ -27,7 +27,7 @@ kconnp (stats|ldcfg|start|stop|restart)
 * Global: /etc/kconnp.conf
 * White list for ACL: /etc/iports.allow
 * Black list for ACL: /etc/iports.deny
-* Communication primitives: /etc/primitives.deny
+* Communication primitives: /etc/primitives.deny(Since v1.1.0)
 
 ######Explains
 * The priority of black list is higher than white black list.
@@ -37,7 +37,7 @@ kconnp (stats|ldcfg|start|stop|restart)
 * The statistics infomation is updated every 5 seconds.
 
 #####Appendix
-######Shutdown Primitives
+######Shutdown Primitives (Since v1.1.0)
 * memcache quit\r\r
 * redis QUIT\r\n
 
