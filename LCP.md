@@ -48,8 +48,8 @@ kconnp (stats|reload|start|stop|restart)
 
 #####附录：
 ###### 通知关闭原语
-* memcache quit\r\n
-* redis QUIT\r\n
+* memcache "quit\r\n"
+* redis "QUIT\r\n"
 
 持续添加中...
 
