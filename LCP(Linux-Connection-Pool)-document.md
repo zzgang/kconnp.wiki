@@ -38,8 +38,8 @@ kconnp (stats|ldcfg|start|stop|restart)
 
 #####Appendix
 ######Shutdown Primitives (Since v1.1.0)
-* memcache quit\r\r
-* redis QUIT\r\n
+* memcache "quit\r\r"
+* redis "QUIT\r\n"
 
 keep adding.
 
