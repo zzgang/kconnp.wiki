@@ -37,7 +37,7 @@ kconnp (stats|reload|start|stop|restart)
 * 全局配置文件: /etc/kconnp.conf
 * 白名单:/etc/iports.allow
 * 黑名单:/etc/iports.deny
-* 通信结束原语：/etc/primitives.deny (从1.1.0加入)
+* 通信原语：/etc/primitives.deny (从版本1.1.0加入)
 
 ######说明：
 * 黑名单优先级高于白名单
