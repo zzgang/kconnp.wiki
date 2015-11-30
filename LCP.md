@@ -46,5 +46,13 @@ kconnp (stats|reload|start|stop|restart)
 * 如果该配置为具体配置且为有状态的连接，那么该连接最多使用一次后，将会关闭
 * 统计信息每5秒更新一次
 
+#####附录：
+* 通知关闭原语
+######Memcache:
+quit\r\n
+######Redis
+QUIT\r\n
+
+持续添加中
 
 **有任何问题请联系**：zzgang2008@foxmail.com
