@@ -15,9 +15,10 @@ Reduce system overload by creating common connection pool in linux kernel layer.
 
 ### Usage
 #####Commands
-kconnp (stats|ldcfg|start|stop|restart)
+kconnp (-v|stats|ldcfg|start|stop|restart)
+* -v: version info (Since 1.0.1)
 * stats: output the statistics infomation
-* reload: reload the config
+* reload: reload the cfgs
 * start: start the service
 * stop: shutdown the service
 * restart: restart the service
