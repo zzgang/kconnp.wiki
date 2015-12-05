@@ -28,7 +28,7 @@ kconnp (-v|stats|ldcfg|start|stop|restart)
 * Global: /etc/kconnp.conf
 * White list for ACL: /etc/iports.allow
 * Black list for ACL: /etc/iports.deny
-* Communication primitives: /etc/primitives.deny(Since v1.1.0)
+* Communication primitives: /etc/primitives.deny (Since v1.1.0)
 
 ######Explains
 * The priority of black list is higher than white black list.
